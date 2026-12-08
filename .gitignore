@@ -1,0 +1,7 @@
+node_modules/
+out/
+iso-verify/
+iso-assets/
+iso-scene/
+*.log
+.DS_Store

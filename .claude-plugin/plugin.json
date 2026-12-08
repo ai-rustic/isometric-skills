@@ -1,0 +1,10 @@
+{
+  "name": "isometric-skills",
+  "version": "0.1.0",
+  "description": "Draw isometric SVG explainer assets, build step-by-step scenes, and check them in headless Chrome.",
+  "author": { "name": "ai-rustic", "url": "https://github.com/ai-rustic" },
+  "homepage": "https://github.com/ai-rustic/isometric-skills",
+  "repository": "https://github.com/ai-rustic/isometric-skills",
+  "license": "MIT",
+  "keywords": ["isometric", "svg", "illustration", "diagram", "explainer", "skills"]
+}

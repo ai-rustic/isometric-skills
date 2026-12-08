@@ -1,0 +1,17 @@
+{
+  "name": "isometric-skills",
+  "owner": { "name": "ai-rustic", "url": "https://github.com/ai-rustic" },
+  "metadata": {
+    "description": "Isometric SVG assets and step scenes for visual explainers."
+  },
+  "plugins": [
+    {
+      "name": "isometric-skills",
+      "source": "./",
+      "description": "Draw isometric SVG explainer assets, build step-by-step scenes, and check them in headless Chrome.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}
