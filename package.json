@@ -1,0 +1,15 @@
+{
+  "name": "isometric-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent Skills for isometric SVG explainer assets and step scenes, with a headless Chrome self-check.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tools/sync-lib.mjs --check && node --test \"test/*.test.js\"",
+    "sync": "node tools/sync-lib.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
