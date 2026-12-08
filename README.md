@@ -88,7 +88,7 @@ npm test          # checks the skill copies of lib/ are in sync, then runs every
 npm run sync      # after editing lib/ (or LICENSE / THIRD_PARTY_NOTICES.md / the shared API reference)
 ```
 
-Edit the library only in `lib/`; the copies under `skills/*/lib/` are generated. Browser tests are skipped when Chrome or Node 22 is missing.
+Edit the library only in `lib/`; the copies under `skills/*/lib/` are generated. Commit messages are always in English; see [CONTRIBUTING.md](CONTRIBUTING.md). Browser tests are skipped when Chrome or Node 22 is missing.
 
 ## Limits
 
