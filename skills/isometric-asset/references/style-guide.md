@@ -74,7 +74,7 @@ Sizes in world units (w × d × h). Keep a new object in proportion with its nei
 | Class | Examples | Footprint | Height |
 |---|---|---|---|
 | Tiny token | key, coin, status light | 6 – 12 | 4 – 12 |
-| Small item | packet 18³, envelope 26 × 3 × 18, padlock 18 × 10 × 15 (+ shackle 11) | 10 – 28 | 10 – 30 |
+| Small item | packet 18³, envelope 26 × 3 × 18, padlock 18 × 10 × 15 (+ shackle 13) | 10 – 28 | 10 – 30 |
 | Person | figurine: base radius 13, total height 50 | 26 | 50 |
 | Device / furniture | desk device, router, laptop, kiosk | 30 – 60 | 6 – 60 |
 | Machine | server rack 38 × 34 × 84 | 30 – 50 | 60 – 100 |

@@ -39,10 +39,11 @@ The built-in assets, explained as answers to the six workflow steps. Read the on
 
 ## Padlock (`message.js`) — a part that sticks out
 
-1. **Parts:** body (rounded box 18 × 10 × 15, r 3) + shackle (a thick arc drawn **on the middle plane of the body** with `onFace(..., "left", x, y + d / 2, ...)`).
-2. **Trick:** the shackle is drawn first, then the body over it, so the body hides the shackle's legs. The shackle is a "tube": an `ink` line 6.4 px wide with a `metal-top` line 3.4 px on top — the outline rule for thick coloured lines.
-3. **Box:** the height includes the shackle (+11) and the open lift (+6), so depth order and framing stay right in both states.
-4. **Options:** `locked`, `scale` (scenes shrink it to 0.72 to sit on an envelope).
+1. **Parts:** body (rounded box 18 × 10 × 15, r 3) + two socket holes on the top face + shackle (a round bar that stands on the body's middle line).
+2. **Trick:** draw the body first, then the holes, then the shackle, so the top face never hides the shackle's legs. The shackle is one closed outline around its centre line, filled `metal-top` with an `ink` stroke. Its thickness is a world size (bar radius 1.5), so it scales with the object.
+3. **Open state:** lift the shackle by 5 and swing it 45° round the leg that stays in. The other leg hangs free, so the open lock does not look like a locked one with a tall shackle.
+4. **Box:** the height includes the shackle (+13.2) and the open lift (+5), so depth order and framing stay right in both states.
+5. **Options:** `locked`, `scale` (scenes shrink it to 0.72 to sit on an envelope).
 
 ## Pill label (`lib/assets/annotations.js`) — an overlay
 
