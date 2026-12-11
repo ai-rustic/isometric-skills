@@ -29,17 +29,53 @@ Each skill folder is self-contained: it carries its own copy of the drawing libr
 /plugin install isometric-skills@isometric-skills
 ```
 
+### With one command, for any of these agents
+
+Run the command for your agent in your project folder. It installs all three skills into that project.
+
+| Agent | Command |
+|---|---|
+| Claude Code | `npx skills add ai-rustic/isometric-skills --skill "*" -a claude-code` |
+| Codex | `npx skills add ai-rustic/isometric-skills --skill "*" -a codex` |
+| Cursor | `npx skills add ai-rustic/isometric-skills --skill "*" -a cursor` |
+| GitHub Copilot | `npx skills add ai-rustic/isometric-skills --skill "*" -a github-copilot` |
+| Antigravity | `npx skills add ai-rustic/isometric-skills --skill "*" -a antigravity` |
+| Antigravity CLI | `npx skills add ai-rustic/isometric-skills --skill "*" -a antigravity-cli` |
+| OpenCode | `npx skills add ai-rustic/isometric-skills --skill "*" -a opencode` |
+| Gemini CLI | `npx skills add ai-rustic/isometric-skills --skill "*" -a gemini-cli` |
+
+- **Several agents, or one not listed:** leave out `-a` and the installer asks which agents to install for.
+- **All your projects:** add `-g`.
+- **Requirements:** Node 22.20 or newer, for the installer only. The skills list their own needs in the table above.
+- **Third-party tool:** the installer is [`skills`](https://github.com/vercel-labs/skills) by Vercel Labs, not part of this repository. It collects anonymous usage data. To turn that off, put `DISABLE_TELEMETRY=1` before the command (macOS, Linux):
+
+```bash
+DISABLE_TELEMETRY=1 npx skills add ai-rustic/isometric-skills --skill "*"
+```
+
 ### By hand (Claude Code or any agent that reads Agent Skills)
 
-Copy the skill folders you want into your skills directory:
+Clone the repository, then copy the three skill folders to the place your agent reads:
+
+| Agent | One project | All your projects |
+|---|---|---|
+| Claude Code | `<project>/.claude/skills/` | `~/.claude/skills/` |
+| Codex, Cursor, GitHub Copilot, OpenCode, Gemini CLI | `<project>/.agents/skills/` | `~/.agents/skills/` |
+| Antigravity, Antigravity CLI | `<project>/.agents/skills/` | `~/.gemini/config/skills/` |
 
 ```bash
 git clone https://github.com/ai-rustic/isometric-skills.git
+
+# Claude Code, all your projects
 mkdir -p ~/.claude/skills
 cp -r isometric-skills/skills/isometric-* ~/.claude/skills/
+
+# Codex, Cursor, GitHub Copilot, OpenCode, Gemini CLI, all your projects
+mkdir -p ~/.agents/skills
+cp -r isometric-skills/skills/isometric-* ~/.agents/skills/
 ```
 
-For one project only, copy them into `<project>/.claude/skills/` instead. Other agents: point them at the `skills/` folder, or copy each folder where your agent looks for `SKILL.md` files.
+For another agent, copy the folders to the place where it looks for `SKILL.md` files.
 
 Why three skills: drawing and composing are different requests with different triggers, and both need the same browser check, so the check is its own skill that the other two call in their loop.
 
